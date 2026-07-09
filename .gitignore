@@ -1,0 +1,10 @@
+# artefatti / pacchetti
+*.zip
+*.tar.gz
+
+# macOS
+.DS_Store
+
+# duplicati di lavoro
+* copia/
+*-copia/
